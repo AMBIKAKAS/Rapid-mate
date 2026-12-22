@@ -1,0 +1,2 @@
+.logo { display: inline-flex; align-items: center; gap: 0.3em; font-family: var(--font-heading); font-weight: 600; font-size: clamp(1.5rem, 1.8vw, 2.125rem); line-height: 1; letter-spacing: -0.02em; }
+.logo__mark { width: auto; height: 1.65em; }

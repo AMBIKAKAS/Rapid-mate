@@ -1,0 +1,60 @@
+/* Design tokens. The largest value of each clamp() is the exact Figma value at 1920px. */
+:root {
+  --pink: #ff0058;
+  --pink-dark: #d6004a;
+  --pink-tint: #fff0f5;
+  --ink: #131314;
+  --paper: #faf9f5;
+  --cream: #fffef0;
+  --yellow: #f4b821;
+
+  --font-heading: 'BC Novatica CYR', 'Manrope', sans-serif;
+  --font-body: 'Poppins', sans-serif;
+
+  --fs-display: clamp(2rem, 3.125vw, 3.75rem); /* 60px */
+  --fs-title: clamp(1.75rem, 2.71vw, 3.25rem); /* 52px */
+  --fs-subtitle: clamp(1.5rem, 2.083vw, 2.5rem); /* 40px */
+  --fs-heading: clamp(1.375rem, 1.667vw, 2rem); /* 32px */
+  --fs-lead: clamp(1.0625rem, 1.25vw, 1.5rem); /* 24px */
+  --fs-body: clamp(1rem, 1.042vw, 1.25rem); /* 20px */
+  --fs-small: clamp(0.9375rem, 0.94vw, 1.125rem); /* 18px */
+
+  --gutter: clamp(20px, 4.167vw, 80px);
+  --section: clamp(56px, 4.167vw, 80px);
+  --gap: clamp(24px, 4.167vw, 80px);
+  --radius: clamp(20px, 1.667vw, 32px);
+  --shadow: 0 0 2px rgba(30, 30, 30, 0.25);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: var(--fs-body);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ul, blockquote, figure { margin: 0; padding: 0; }
+h1, h2, h3 { font-family: var(--font-heading); font-weight: 500; line-height: 1.25; text-wrap: balance; }
+ul { list-style: none; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+img, svg { display: block; max-width: 100%; }
+img { height: auto; }
+section[id], footer[id] { scroll-margin-top: 16px; }
+:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+
+.container { width: 100%; max-width: 1920px; margin-inline: auto; padding-inline: var(--gutter); }
+.display { font-size: var(--fs-display); text-transform: capitalize; }
+.capitalize { text-transform: capitalize; }
+
+.skip-link { position: absolute; left: 16px; top: -80px; z-index: 100; padding: 12px 20px; background: var(--ink); color: var(--paper); }
+.skip-link:focus { top: 8px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition: none !important; animation: none !important; }
+}

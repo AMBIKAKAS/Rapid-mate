@@ -1,0 +1,7 @@
+.stats-section { background: var(--pink-tint); box-shadow: var(--shadow); }
+.stats { display: flex; justify-content: space-between; gap: 24px; padding-block: var(--section); }
+.stats li { display: flex; flex-direction: column; align-items: center; gap: clamp(8px, 0.833vw, 16px); text-align: center; text-transform: capitalize; }
+.stats strong { font-size: var(--fs-display); font-weight: 400; line-height: 1.25; }
+.stats span { font-family: var(--font-heading); font-weight: 500; line-height: 1.25; }
+
+@media (max-width: 767px) { .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 36px 16px; } }

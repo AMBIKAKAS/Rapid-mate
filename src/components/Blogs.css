@@ -1,0 +1,26 @@
+.blogs__header { display: flex; justify-content: space-between; align-items: center; gap: 16px; }
+.blogs__grid { display: grid; grid-template-columns: repeat(3, 1fr); align-items: start; gap: var(--gap); margin-top: var(--gap); }
+.post__image { width: 100%; aspect-ratio: 533.33 / 512; object-fit: cover; border-radius: var(--radius); }
+.post__body { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; margin-top: clamp(24px, 2.083vw, 40px); }
+.post__body .btn { margin-top: clamp(8px, 1.25vw, 24px); }
+.post__meta { display: flex; flex-wrap: wrap; gap: 4px 24px; font-family: var(--font-heading); font-weight: 500; font-size: var(--fs-small); }
+.post__date { color: var(--pink); }
+.post h3 { font-size: var(--fs-heading); line-height: 1.5; text-wrap: wrap; }
+
+.post--featured { display: grid; grid-template-columns: 1020fr 660fr; gap: var(--gap); margin-top: var(--gap); }
+.post--featured .post__image { aspect-ratio: 1020 / 551; }
+.post--featured .post__body { margin-top: 0; gap: clamp(16px, 1.45vw, 28px); }
+.post--featured h3 { font-size: var(--fs-subtitle); letter-spacing: -0.035em; }
+.post--featured .btn { margin-top: auto; }
+
+@media (max-width: 1023px) {
+  .post--featured, .blogs__grid { grid-template-columns: 1fr; }
+  .blogs__grid { gap: 56px; margin-top: 56px; }
+  .post h3 { line-height: 1.35; }
+}
+
+/* Tablet: picture beside the text, so the near-square artwork is never cropped */
+@media (min-width: 600px) and (max-width: 1023px) {
+  .blogs__grid .post { display: grid; grid-template-columns: 2fr 3fr; align-items: start; gap: 32px; }
+  .blogs__grid .post__body { margin-top: 0; }
+}

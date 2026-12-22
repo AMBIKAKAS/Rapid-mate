@@ -1,0 +1,17 @@
+.app-section { margin-block: var(--section); background: var(--cream); box-shadow: var(--shadow); }
+.app { display: grid; grid-template-columns: 626fr 974fr; align-items: center; gap: 8.333vw; padding-block: var(--section); }
+@media (min-width: 1920px) { .app { gap: 160px; } }
+.app__art { width: 100%; }
+.app__title { max-width: 15em; color: var(--pink); font-size: var(--fs-display); line-height: 1.2; text-transform: capitalize; }
+.app__text { margin-top: clamp(20px, 2.083vw, 40px); font-family: var(--font-heading); font-weight: 500; font-size: var(--fs-heading); line-height: 1.2; text-transform: capitalize; }
+.app__badges { display: flex; flex-wrap: wrap; gap: 16px clamp(16px, 4.167vw, 80px); margin-top: 24px; }
+
+.badge { display: flex; align-items: center; gap: 0.35em; width: clamp(200px, 15.84vw, 304px); aspect-ratio: 304 / 85.5; padding: 0 5.35%; padding-inline: clamp(11px, 0.85vw, 16px); background: var(--ink); color: #f7f5dd; border-radius: clamp(8px, 0.7vw, 13px); font-family: var(--font-heading); font-size: clamp(1.75rem, 2.2vw, 2.6rem); line-height: 1; white-space: nowrap; transition: transform 0.2s; }
+.badge:hover { transform: translateY(-3px); }
+.badge svg { height: 65%; width: auto; flex: none; }
+.badge small { display: block; margin-bottom: 0.2em; font-size: 0.42em; }
+
+@media (max-width: 767px) {
+  .app { grid-template-columns: 1fr; gap: 32px; }
+  .app__art { width: min(100%, 360px); margin-inline: auto; }
+}
